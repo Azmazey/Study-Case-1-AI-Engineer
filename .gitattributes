@@ -1,0 +1,3 @@
+# Skrip shell harus LF agar bisa dijalankan di container Postgres (penting kalau kamu memakai Windows).
+*.sh text eol=lf
+*.sql text eol=lf

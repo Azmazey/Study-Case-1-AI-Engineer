@@ -1,0 +1,18 @@
+# Bagian B (SQL, dashboard, infrastruktur). Gabungkan dengan requirements A dan C (satu file di root repo).
+psycopg[binary]>=3.2
+langchain>=0.3
+langchain-openai>=0.2
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-dotenv>=1.0
+
+# Dibutuhkan runtime oleh rag/ (Anggota A). Lihat rag/requirements.txt
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+rank-bm25>=0.2.2
+numpy>=1.26
+# Anggota C: tambahkan langgraph (dan paket lain yang dipakai agent/) di sini
+
+# Tes
+pytest>=8.0
+httpx>=0.27

@@ -1,26 +1,8 @@
-# Kredensial (JANGAN di-commit)
 .env
-*.env
-!.env.example
-
-# Python
 __pycache__/
-*.py[cod]
-venv/
+*.pyc
 .venv/
-env/
-*.egg-info/
+tests/results.*
 .pytest_cache/
-.ipynb_checkpoints/
-
-# Vector store / data hasil generate
-chroma_db/
-vectorstore/
-*.faiss
-*.pkl
-
-# Editor & OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+node_modules/
+dashboard/frontend/dist/
