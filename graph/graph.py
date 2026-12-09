@@ -17,7 +17,7 @@ from graph.state import AgentState
 
 # --- IMPORT CHECKPOINTER & THREAD HELPER (Dari memory/history.py) ---
 try:
-    from agent.memory.history import clear_state, get_checkpointer, get_thread_id
+    from memory.history import clear_state, get_checkpointer, get_thread_id
 except ImportError:
     def get_checkpointer():
         return InMemorySaver()
@@ -82,8 +82,8 @@ agent_graph = build_graph()
 
 def run_agent(user_id: str, text: str) -> str:
     """
-    Entry point utama yang dipanggil oleh dashboard Streamlit (dashboard/app.py).
-    - user_id: session ID dashboard Streamlit, dipakai sebagai thread_id memory.
+    Entry point utama yang dipanggil oleh dashboard (dashboard/app.py).
+    - user_id: session ID dashboard, dipakai sebagai thread_id memory.
     - text: input pertanyaan pengguna.
     - Tidak pernah melempar exception ke pemanggil; kegagalan dikembalikan sebagai pesan teks.
     """
