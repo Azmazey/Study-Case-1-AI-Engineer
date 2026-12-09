@@ -7,7 +7,7 @@ Final Project AI Engineering Study Group, Big Data Lab (Study Case 1), Kelompok 
 |---|---|---|
 | Rainal Wibawa Hamara | RAG Engineer | `/rag/` |
 | _(isi)_ | SQL, Dashboard & Infrastruktur | `/sql/`, `/dashboard/`, `/deploy/`, `/tests/` |
-| _(isi)_ | Agent LangGraph & Memory | `/agent/` |
+| Najla Tsabita Afiyah | Agent LangGraph & Memory | `/agent/` |
 
 ## Aturan kerja
 - Jangan commit langsung ke `main`. Kerjakan di branch masing-masing.
