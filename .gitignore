@@ -1,0 +1,20 @@
+# Environment & Secret Keys
+.env
+.env.*
+*.pem
+*.key
+
+# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# IDE & OS Files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
