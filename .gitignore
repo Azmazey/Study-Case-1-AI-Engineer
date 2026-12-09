@@ -6,3 +6,5 @@ tests/results.*
 .pytest_cache/
 node_modules/
 dashboard/frontend/dist/
+.env.*
+!.env.example

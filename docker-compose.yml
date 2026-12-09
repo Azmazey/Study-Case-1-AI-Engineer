@@ -29,6 +29,8 @@ services:
     environment:
       # di dalam docker, host database = nama service "db"
       DATABASE_URL_RO: postgresql://bot_ro:${RO_PASSWORD}@db:5432/${POSTGRES_DB}
+      # koneksi tulis untuk memory agent (checkpoint LangGraph di PostgreSQL)
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
     depends_on:
       db:
         condition: service_healthy
