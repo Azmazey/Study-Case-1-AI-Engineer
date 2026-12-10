@@ -16,5 +16,5 @@ COPY . .
 COPY --from=web /web/dist ./dashboard/frontend/dist
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
-  CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=4)" || exit 1
-CMD ["uvicorn", "dashboard.app:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=4)" || exit 1
+CMD ["sh", "-c", "uvicorn dashboard.app:app --host 0.0.0.0 --port ${PORT:-8000}"]
