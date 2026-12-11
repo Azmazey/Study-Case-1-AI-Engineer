@@ -6,18 +6,17 @@
 # Python
 __pycache__/
 *.py[cod]
-venv/
 .venv/
+venv/
 env/
 *.egg-info/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Vector store / data hasil generate
-chroma_db/
-vectorstore/
-*.faiss
-*.pkl
+# Hasil generate
+tests/results.*
+node_modules/
+dashboard/frontend/dist/
 
 # Editor & OS
 .vscode/

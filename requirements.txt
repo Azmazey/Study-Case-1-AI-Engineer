@@ -1,0 +1,29 @@
+# Dependensi gabungan runtime (A: rag, B: sql + dashboard, C: agent). Python 3.12.
+# Untuk membangun ulang indeks RAG (python -m rag.ingest) tambahkan: pip install -r rag/requirements.txt
+
+# --- LLM & LangChain ---
+langchain-core>=1.0
+langchain-openai>=1.0
+langchain-text-splitters>=1.0
+openai>=1.50
+
+# --- Agent (C) ---
+langgraph>=1.0
+langgraph-checkpoint-postgres>=3.0
+
+# --- RAG (A) ---
+rank-bm25>=0.2.2
+numpy>=1.26
+
+# --- SQL, API, dashboard (B) ---
+psycopg[binary]>=3.2
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-dotenv>=1.0
+
+# --- Bot Telegram ---
+python-telegram-bot>=21.0
+
+# --- Tes ---
+pytest>=8.0
+httpx>=0.27
